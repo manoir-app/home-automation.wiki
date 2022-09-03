@@ -11,7 +11,7 @@ During installation or just after, you should deploy MicroK8S and and those serv
 - Ingress
 - host-storage
 
-# Create a local server for hosting all the files
+# Create a local server path for hosting all the files
 
 ```
 sudo mkdir /home-automation/docker

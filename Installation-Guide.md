@@ -1,6 +1,6 @@
-Based on a Ubuntu Server "minimized" version 22.04.
-
 # Installation guide
+
+Based on a Ubuntu Server "minimized" version 22.04.
 
 ## MicroK8S
 

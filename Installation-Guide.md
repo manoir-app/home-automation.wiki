@@ -2,7 +2,7 @@ Based on a Ubuntu Server "minimized" version 22.04.
 
 # Installation guide
 
-# MicroK8S
+## MicroK8S
 
 During installation or just after, you should deploy MicroK8S and and those services :
 
@@ -11,14 +11,14 @@ During installation or just after, you should deploy MicroK8S and and those serv
 - Ingress
 - host-storage
 
-# Create a local server path for hosting all the files
+## Create a local server path for hosting all the files
 
 ```
 sudo mkdir /home-automation/docker
 ```
 
 
-# A docker registry
+## A docker registry
 
 If you plan to develop your own extensions, you'll need a registry. We tried to use MicroK8S internal registry, but it's a bit cumbersome to get all the ingress to work, so we suggest you install Docker's Registry.
 
